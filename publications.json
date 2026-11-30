@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "works": [
     {
       "t": "Comparative efficacy of bowel preparation strategies in colorectal surgery: A network meta-analysis of randomized controlled trials",
@@ -19,9 +19,8 @@
       "v": "Neuromodulation: Technology at the Neural Interface",
       "doi": "10.1016/j.neurom.2026.09.008",
       "url": "",
-      "a": "OK Abdelsalam, N Mosad, ME Abouelmagd, M Messak, NA Almosilhy, et al.",
-      "kind": "art",
-      "first": true
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "Efficacy and Safety of Plerixafor in High-grade Glioma: A Systematic Review (P7-6.005)",
@@ -90,8 +89,10 @@
       "v": "ASIDE Internal Medicine",
       "doi": "10.71079/ASIDE.IM.042526637",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "OK Abdelsalam, M Almasalma, AN Shelbaya, A Raja Albishti, MH Khalil, et al.",
+      "kind": "art",
+      "first": true,
+      "abs": "<p>Background: Multiple sclerosis (MS) is an immune-mediated disorder characterized by demyelination within the central nervous system, resulting in fatigue, pain, cognitive dysfunction, and motor impairment. Remotely supervised transcranial direct current stimulation (RS‑tDCS) is a noninvasive, low-cost, home-based intervention that modulates neuronal excitability and enhances neural network function, potentially benefiting individuals with MS. This meta-analysis aimed to evaluate the efficacy of RS‑tDCS in MS.\nMethods: A systematic search was conducted in PubMed, Web of Science, Scopus, and the Cochrane Library for randomized controlled trials (RCTs) evaluating RS‑tDCS in MS. The primary outcome was information‑processing speed. Statistical analyses were performed using R software (version 4.5.0) and a random‑effects model to calculate pooled standardized mean differences (SMDs) and mean differences (MDs) with 95% confidence intervals (CIs). Risk of bias was assessed using the Cochrane ROB‑2 tool.\nResults: Five RCTs, most featuring co-interventions alongside RS-tDCS in both study arms and one specifically targeting MS patients with cannabis use disorder, including 291 participants, were analyzed. Active RS‑tDCS did not significantly improve information‑processing speed (SMD = 0.20; 95% CI: –0.06 to 0.45; P = 0.13, n studies: 4). No significant effects were observed for secondary outcomes.\nConclusion: Evidence from five heterogeneous RCTs, predominantly featuring co-interventions, shows no clear benefit of RS-tDCS for MS cognitive or functional outcomes (very low to low certainty). This highlights substantial uncertainty; larger standalone trials are required.</p>"
     },
     {
       "t": "Robot-assisted Endoscopic Submucosal Dissection in Gastrointestinal Lesions: A Systematic Review and Meta-Analysis",
@@ -119,18 +120,18 @@
       "v": "Clinical Lymphoma Myeloma and Leukemia",
       "doi": "10.1016/s2152-2650(25)02213-x",
       "url": "",
-      "a": "BA Zoubi, O Abdelsalam, Y Al-Mashaqbah, HM Radi, B Khater, et al.",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
-      "t": "P863-Efficacy and Safety of Early High-Efficacy Therapy vs Escalation Strategy in Multiple Sclerosis: A Systematic Review and Meta-analysis",
+      "t": "ECTRIMS 2025 Paper Poster Session 1 and 2",
       "y": 2025,
       "v": "Multiple Sclerosis Journal",
       "doi": "10.1177/13524585251358344",
       "url": "",
       "a": "",
-      "kind": "abs"
+      "kind": "abs",
+      "first": false
     },
     {
       "t": "Efficacy and safety of remote electrical neuromodulation in migraine: a comprehensive systematic review and meta-analysis",
@@ -156,9 +157,8 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000210615",
       "url": "",
-      "a": "Y Arafeh, OK Abdelsalam, FASA Osman, NA Almosilhy, SMB Khaled, et al.",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "Efficacy and Safety of Remote Electrical Neuromodulation for Migraine Treatment: A Systematic Review and Meta-Analysis (P6-12.007)",
