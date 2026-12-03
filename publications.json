@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "works": [
     {
       "t": "Comparative efficacy of bowel preparation strategies in colorectal surgery: A network meta-analysis of randomized controlled trials",
@@ -111,8 +111,10 @@
       "v": "Systematic Reviews",
       "doi": "10.1186/s13643-025-02961-6",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "ME Abouelmagd, NA Almosilhy, HA Makhlouf, AK Hassan, ASA Osman, et al.",
+      "kind": "art",
+      "first": false,
+      "abs": "<strong>Abstract.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Dementia is a growing public health concern, affecting over 55 million people worldwide, with Alzheimer’s disease (AD) being the most prevalent cause. Cholinesterase inhibitors (ChEIs) and memantine remain the mainstay pharmacological treatment for AD and other dementias, despite their modest benefits and potential adverse effects. The safety profiles of these medications, particularly at different doses and formulations, remain inadequately explored, necessitating a comprehensive evaluation.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>This systematic review and network meta-analysis (NMA) will assess the safety of ChEIs (donepezil, galantamine, rivastigmine) and memantine in dementia treatment. We will include randomized controlled trials (RCTs) with ≥ 3 months of follow-up, evaluating adverse events (AEs), serious adverse events (SAEs), and treatment discontinuation rates. A comprehensive literature search will be conducted in PubMed, Scopus, Web of Science, and Cochrane Library, with additional searches in Google Scholar and reference lists of included studies.</p>\n                    <p>\n                      Data extraction will follow a standardized approach, and study quality will be assessed using the Cochrane risk-of-bias tool-2. A Frequentist or Bayesian NMA framework will be used to compare safety profiles, with heterogeneity assessed using the I\n                      2\n                      test.\n                    </p>\n                  \n                  \n                    <strong>Discussion.</strong> \n                    <p>By addressing gaps in prior NMAs, this study aims to provide an in-depth evaluation of safety outcomes associated with different ChEI and memantine doses and formulations across various dementia types. The findings will support clinicians in making informed treatment decisions and guide future research and policy development for dementia management.</p>\n                  \n                  \n                    <strong>Systematic review registration.</strong> \n                    <p>PROSPERO (CRD42025642902).</p>"
     },
     {
       "t": "HL-1124: Is Radiotherapy Still Needed in Bulky Advanced Hodgkin Lymphoma? A Systematic Review and Meta-Analysis",
@@ -139,9 +141,8 @@
       "v": "BMC Neurology",
       "doi": "10.1186/s12883-025-04291-5",
       "url": "",
-      "a": "AZ Alnajjar, MMM Mustafa, OK Abdelsalam, I Sharabati, AK Hassan, et al.",
-      "kind": "art",
-      "first": false
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "543 Efficacy and Safety of Early Chest Tube Removal with High-Output Drainage Versus Routine Removal After Selective Pulmonary Resection: A Systematic Review and Meta-Analysis",
