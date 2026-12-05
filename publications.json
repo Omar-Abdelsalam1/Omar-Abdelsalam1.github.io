@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "works": [
     {
       "t": "Comparative efficacy of bowel preparation strategies in colorectal surgery: A network meta-analysis of randomized controlled trials",
@@ -19,8 +19,9 @@
       "v": "Neuromodulation: Technology at the Neural Interface",
       "doi": "10.1016/j.neurom.2026.09.008",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "OK Abdelsalam, N Mosad, ME Abouelmagd, M Messak, NA Almosilhy, et al.",
+      "kind": "art",
+      "first": true
     },
     {
       "t": "Efficacy and Safety of Plerixafor in High-grade Glioma: A Systematic Review (P7-6.005)",
@@ -48,8 +49,9 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000216062",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "O Abdelsalam, H Khelifa, FK Alfahmi, M AbuZarifa, H Hamza, et al.",
+      "kind": "abs",
+      "first": true
     },
     {
       "t": "Rates of Discontinuation and Nonpublication of Ischemic Stroke Trials Involving Intravenous Thrombolysis: A Cross-sectional Analysis (P8-5.006)",
@@ -78,8 +80,9 @@
       "v": "E-Posters",
       "doi": "10.1136/gutjnl-2026-bsg.454",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "A Mahmoud Genidy, A Awad, O Khaled Abdelsalam, B Mohamed Hamed, N Mahmoud Ibrahim, et al.",
+      "kind": "abs",
+      "first": false
     },
     {
       "t": "Adjunctive Remotely Supervised tDCS in Multiple Sclerosis: A GRADE-Assessed Meta-analysis of Sham-Controlled Trials on Cognitive, Fatigue, Mobility, and Quality-of-Life Outcomes",
@@ -116,9 +119,8 @@
       "v": "Clinical Lymphoma Myeloma and Leukemia",
       "doi": "10.1016/s2152-2650(25)02213-x",
       "url": "",
-      "a": "BA Zoubi, O Abdelsalam, Y Al-Mashaqbah, HM Radi, B Khater, et al.",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "P863-Efficacy and Safety of Early High-Efficacy Therapy vs Escalation Strategy in Multiple Sclerosis: A Systematic Review and Meta-analysis",
