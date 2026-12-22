@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "works": [
     {
       "t": "Clinical Effectiveness, Safety, and Predictors of Response to Telitacicept in Myasthenia Gravis: A Meta-Analysis with Individual Patient Data Analysis",
@@ -8,9 +8,39 @@
       "v": "Bratislava Medical Journal",
       "doi": "10.1007/s44411-026-00942-2",
       "url": "",
-      "a": "H Sabet, OK Abdelsalam, N Mosad, H Khelifa, M Aldehri, et al.",
+      "a": "",
+      "kind": "art"
+    },
+    {
+      "t": "Cognitive Efficacy Of Cholinesterase Inhibitors And Memantine In Dementia: A Network Meta‐analysis",
+      "y": 2026,
+      "v": "Alzheimer's &amp; Dementia",
+      "doi": "10.1002/alz71969_000734",
+      "url": "",
+      "a": "ME Abouelmagd, YA Ismail, A Shaheen, AA Hassan, H Makhlouf, et al.",
       "kind": "art",
-      "first": false
+      "first": false,
+      "abs": "<strong>Abstract.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Cognitive outcomes of cholinesterase inhibitors (ChEIs) and memantine have been evaluated across Alzheimer’s disease (AD), vascular dementia (VaD), and Lewy body/Parkinson’s disease dementias (DLB/PDD), but comparative efficacy across drugs, doses, and dementia types remains uncertain. We conducted a network meta‐analysis (NMA) to compare and rank cognitive efficacy across these conditions.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We performed a systematic review and random‐effects NMA of randomized controlled trials (RCTs) identified through May 2025. We included 93 RCTs reporting validated cognitive outcomes in AD, VaD, and DLB/PDD. Treatment effects were summarized as standardized mean differences (SMDs) with 95% confidence intervals (95% CIs), and treatments were ranked within each dementia category and severity subgroup where data permitted.</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>In AD, the highest‐ranked treatments were galantamine 32 mg (SMD 0.69, 95% CI 0.22–1.17), donepezil 27.5 mg patch (SMD 0.54, −0.07–1.15), and rivastigmine 6–12 mg (SMD 0.55, −0.11–1.22). In mild‐to‐moderate AD, rivastigmine produced the largest cognitive benefits (patch 10 mg: SMD 1.55, 0.87–2.22; tablet 12 mg: SMD 1.51, 0.94–2.09). In moderate‐to‐severe AD, the top‐ranked regimens were rivastigmine 12 mg (SMD 0.49, 0.15–0.82), donepezil 5 mg (SMD 0.46, 0.11–0.80), and memantine plus donepezil 10 mg (SMD 0.44, 0.15–0.74). In DLB/PDD, galantamine 16 mg ranked highest (SMD 1.30, 0.47–2.13), while other ChEIs also showed significant cognitive improvement. In VaD, significant benefits were observed only with donepezil 10 mg (SMD 0.34, 0.15–0.53) and donepezil 5 mg (SMD 0.22, 0.06–0.37). Memantine monotherapy showed minimal or no benefit in DLB/PDD (SMD −0.38) and VaD (SMD 0.08), and ranked low in mild‐to‐moderate AD (SMD 0.16).</p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>Rivastigmine showed the largest effects in mild‐to‐moderate AD, galantamine ranked highest in DLB/PDD, and donepezil was the only treatment demonstrating consistent cognitive benefit in VaD. These findings provide comparative rankings that can inform drug and dose selection when cognitive outcomes are prioritized.</p>"
+    },
+    {
+      "t": "Comparative Cognitive Effects Of Cholinesterase Inhibitors Across Dementia Types: Meta‐analysis With Meta‐regression Of Rcts",
+      "y": 2026,
+      "v": "Alzheimer's &amp; Dementia",
+      "doi": "10.1002/alz71969_000733",
+      "url": "",
+      "a": "ME Abouelmagd, H Makhlouf, A Osman, O Abdelsalam, AZ Alnajjar, et al.",
+      "kind": "art",
+      "first": false,
+      "abs": "<strong>Abstract.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Cholinesterase inhibitors (ChEIs) are standard therapy in Alzheimer's disease (AD) and increasingly prescribed in dementia with Lewy bodies or Parkinson's disease dementia (DLB/PDD) and vascular dementia (VaD). Studies suggest more cortical cholinergic loss in DLB/PDD than in AD. It is unclear whether these biological differences translate into distinct cognitive responses to ChEI.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We conducted a systematic review and dose‐specific meta‐analysis of randomized controlled trials (RCTs) of ChEIs (donepezil, galantamine, rivastigmine) versus placebo in adults with AD, DLB/PDD, or VaD. Searches of MEDLINE, Scopus, Web of Science, Embase, and CENTRAL were completed to July 2025. The primary outcome was change in global cognition (MMSE, ADAS‐Cog). We pooled standardized‐mean‐differences (SMDs) across instruments and mean‐differences (MDs) with 95% confidence‐intervals (95% CI) on the scales using random‐effects models and fitted a meta‐regression with diagnosis as a moderator.</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>\n                      A total of 60 RCTs were included in our study. In AD, all licensed ChEI doses produced small but consistent cognitive gains. Donepezil 5 and 10 mg improved global cognition (AD SMDs of 0.30 and 0.29). Galantamine 16–24 mg and rivastigmine 6–12 mg showed similar effects in AD (SMDs of 0.31 and 0.95). In DLB/PDD, responses were consistently larger: donepezil 10 mg SMD 0.51 (95%CI 0.35–0.66), galantamine 16 to 24 mg SMD 1.28 (95%CI 0.60–1.96) with about 5 MMSE points gained (MD 5.00, 95%CI 2.65–7.35), and rivastigmine 6 to 12 mg SMD 0.65 (95%CI −0.19–1.49). Meta‐regression confirmed greater benefit in DLB/PDD than in AD for donepezil 10 mg (β = 0.21 SMD units,\n                      p\n                       = 0.034) and for galantamine (β = 4.28 MMSE points,\n                      p\n                       = 0.0004 to 0.011). In VaD, donepezil 5 and 10 mg and rivastigmine produced small but statistically significant gains (SMD 0.27 to 0.47; MMSE MD 0.60 to 1.10; SIB MD 9.40), whereas galantamine showed little cognitive effect (SMD 0.06, 95% CI −0.08 to 0.21).\n                    </p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>Across dementia subtypes with differing cholinergic pathology, licensed ChEI doses yield modest cognitive benefits in AD and VaD, but substantially larger effects in DLB/PDD. This gradient of response is broadly consistent with the severity of underlying cholinergic deficits and supports prioritizing ChEIs in DLB/PDD.</p>"
+    },
+    {
+      "t": "Comparative Safety Of Cholinesterase Inhibitors And Memantine For Dementia: A Grade‐assessed Network Meta‐analysis",
+      "y": 2026,
+      "v": "Alzheimer's & Dementia",
+      "doi": "10.1002/alz71969_000728",
+      "url": "",
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "Comparative efficacy of bowel preparation strategies in colorectal surgery: A network meta-analysis of randomized controlled trials",
@@ -18,8 +48,10 @@
       "v": "World Journal of Gastrointestinal Surgery",
       "doi": "10.4240/wjgs.124318",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "M AbuZarifa, M Hijazy, AZ Alnajjar, OK Abdelsalam, A Ajjur, et al.",
+      "kind": "art",
+      "first": false,
+      "abs": "<p>BACKGROUND</p>\n                  <p>Colorectal surgeries are commonly performed procedures, yet they are associated with a considerable risk of complications such as surgical site infections (SSIs) and anastomotic leaks. Preoperative approaches, including mechanical bowel preparation (MBP) and oral antibiotics (OAB), aim to reduce these risks.</p>\n                  <p>AIM</p>\n                  <p>To comprehensively evaluate and compare the efficacy of various bowel preparation approaches in reducing postoperative complications following colorectal surgery.</p>\n                  <p>METHODS</p>\n                  <p>A thorough literature search was conducted in PubMed, Cochrane Library, Web of Science, and Scopus up to April 28, 2025. A frequentist network meta-analysis with a random-effects model was used to calculate relative risks with 95% confidence intervals (CIs), and interventions were ranked using P  scores. Confidence in Network Meta-Analysis assessment was used to evaluate the confidence in the evidence. Primary outcomes included incisional SSI and organ space SSI. Secondary outcomes encompassed anastomotic leakage, postoperative ileus, and Clavien-Dindo I-II complications.</p>\n                  <p>RESULTS</p>\n                  <p>Our analysis, conducted on 38 studies, showed that the combination of MBP and OAB considerably reduced incisional SSI with a relative risk of 0.53 (95%CI: 0.29-0.99, P  = 0.04) and organ-space SSI with a relative risk of 0.62 (95%CI: 0.39-0.99, P  = 0.04), demonstrating a statistically significant effect. In the secondary outcomes, OAB-containing regimens showed superiority to the other treatments, and they also had the highest P  score.</p>\n                  <p>CONCLUSION</p>\n                  <p>Even though the combination of MBP and OAB is strongly supported as the preferred strategy for preventing infectious postoperative complications, these findings are not only in line with current recommendations but also provide a foundation for additional research that will investigate their relevance to a larger variety of surgical procedures.</p>"
     },
     {
       "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (rTMS) in Alzheimer's disease: An Updated Meta-analysis of 35 Randomized Sham-controlled Trials",
@@ -27,8 +59,9 @@
       "v": "Neuromodulation: Technology at the Neural Interface",
       "doi": "10.1016/j.neurom.2026.09.008",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "OK Abdelsalam, N Mosad, ME Abouelmagd, M Messak, NA Almosilhy, et al.",
+      "kind": "art",
+      "first": true
     },
     {
       "t": "Efficacy and Safety of Plerixafor in High-grade Glioma: A Systematic Review (P7-6.005)",
@@ -46,9 +79,8 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000215502",
       "url": "",
-      "a": "DK Ewis, A Almarfadi, O Abdelsalam, M Ali, A Abunamoos, et al.",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "Efficacy of Transcranial Direct Current Stimulation for Chronic Lower Back Pain: An Updated Systematic Review and Meta-analysis (P10-14.007)",
@@ -70,15 +102,13 @@
       "first": false
     },
     {
-      "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (\n                    <scp>rTMS</scp>\n                    ) in Peripheral Neuropathic Pain: A\n                    <scp>GRADE</scp>\n                    ‐Assessed Meta‐Analysis of Randomized Sham‐Controlled Trials",
+      "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (rTMS) in Peripheral Neuropathic Pain: A GRADE‐Assessed Meta‐Analysis of Randomized Sham‐Controlled Trials",
       "y": 2026,
       "v": "Pain Practice",
       "doi": "10.1111/papr.70169",
       "url": "",
-      "a": "OK Abdelsalam, RG Mohamed, MAT Mahmoud, AIA Dawoud, RSS Labib, et al.",
-      "kind": "art",
-      "first": true,
-      "abs": "<strong>ABSTRACT.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Peripheral neuropathic pain (PNP) results from damage to peripheral nerves, leading to intractable or exaggerated pain. Repetitive transcranial magnetic stimulation (rTMS) is a non‐invasive therapeutic method that modulates cortical neuronal activity and can promote endogenous opioid release, with a potential analgesic effect. This meta‐analysis evaluates the efficacy and safety of rTMS use in PNP patients.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We systematically searched PubMed, Web of Science, Scopus, and the Cochrane Library for randomized controlled trials (RCTs) evaluating rTMS in PNP. The primary outcome was pain intensity. Statistical analysis was performed using Review Manager version 5.4.1. Risk of bias was assessed using the Cochrane RoB 2 tool, and a random‐effects model was used to compute pooled estimates, expressed as standardized mean differences (SMD), mean differences (MD), and risk ratios (RR) with 95% confidence intervals (CI).</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>\n                      Nine studies with 435 patients were included. rTMS significantly improved pain intensity (SMD = −1.11, 95% CI: [−1.72, −0.49];\n                      p\n                       = 0.0004) and achieved a 30% reduction in pain (RR = 3.31, 95% CI: [0.98, 11.20];\n                      p\n                       = 0.05). Improvements in sleep quality (SMD = −1.02,\n                      p\n                       = 0.26) and Patient Global Impression of Change were not statistically significant (RR = 1.70,\n                      p\n                       = 0.13). Safety analysis showed no significant increase in adverse events such as headache (RR = 1.32,\n                      p\n                       = 0.1), dizziness, pain at the stimulation site, sleep disturbances, or cognitive complaints.\n                    </p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>rTMS significantly reduces pain in PNP patients without major safety concerns. While findings support its clinical utility, high heterogeneity and limited long‐term data suggest further standardized trials are warranted.</p>\n                  \n                  \n                    <strong>Prospero Registration.</strong> \n                    <p>CRD42024628350</p>"
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "P344 Robot-assisted endoscopic submucosal dissection in gastrointestinal lesions: a systematic review and meta-analysis",
@@ -86,9 +116,8 @@
       "v": "E-Posters",
       "doi": "10.1136/gutjnl-2026-bsg.454",
       "url": "",
-      "a": "A Mahmoud Genidy, A Awad, O Khaled Abdelsalam, B Mohamed Hamed, N Mahmoud Ibrahim, et al.",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "Adjunctive Remotely Supervised tDCS in Multiple Sclerosis: A GRADE-Assessed Meta-analysis of Sham-Controlled Trials on Cognitive, Fatigue, Mobility, and Quality-of-Life Outcomes",
@@ -96,19 +125,18 @@
       "v": "ASIDE Internal Medicine",
       "doi": "10.71079/ASIDE.IM.042526637",
       "url": "",
-      "a": "OK Abdelsalam, M Almasalma, AN Shelbaya, A Raja Albishti, MH Khalil, et al.",
-      "kind": "art",
-      "first": true,
-      "abs": "<p>Background: Multiple sclerosis (MS) is an immune-mediated disorder characterized by demyelination within the central nervous system, resulting in fatigue, pain, cognitive dysfunction, and motor impairment. Remotely supervised transcranial direct current stimulation (RS‑tDCS) is a noninvasive, low-cost, home-based intervention that modulates neuronal excitability and enhances neural network function, potentially benefiting individuals with MS. This meta-analysis aimed to evaluate the efficacy of RS‑tDCS in MS.\nMethods: A systematic search was conducted in PubMed, Web of Science, Scopus, and the Cochrane Library for randomized controlled trials (RCTs) evaluating RS‑tDCS in MS. The primary outcome was information‑processing speed. Statistical analyses were performed using R software (version 4.5.0) and a random‑effects model to calculate pooled standardized mean differences (SMDs) and mean differences (MDs) with 95% confidence intervals (CIs). Risk of bias was assessed using the Cochrane ROB‑2 tool.\nResults: Five RCTs, most featuring co-interventions alongside RS-tDCS in both study arms and one specifically targeting MS patients with cannabis use disorder, including 291 participants, were analyzed. Active RS‑tDCS did not significantly improve information‑processing speed (SMD = 0.20; 95% CI: –0.06 to 0.45; P = 0.13, n studies: 4). No significant effects were observed for secondary outcomes.\nConclusion: Evidence from five heterogeneous RCTs, predominantly featuring co-interventions, shows no clear benefit of RS-tDCS for MS cognitive or functional outcomes (very low to low certainty). This highlights substantial uncertainty; larger standalone trials are required.</p>"
+      "a": "",
+      "kind": "art"
     },
     {
-      "t": "Robot-assisted Endoscopic Submucosal Dissection in Gastrointestinal Lesions: A Systematic Review and Meta-Analysis",
-      "y": 2025,
+      "t": "Robot-assisted endoscopic submucosal dissection in gastrointestinal lesions: A systematic review and meta-analysis",
+      "y": 2026,
       "v": "Clinics and Research in Hepatology and Gastroenterology",
       "doi": "10.1016/j.clinre.2025.102752",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "AM Genidy, A Awad, OK Abdelsalam, BM Hamed, NM Ibrahim, et al.",
+      "kind": "art",
+      "first": false
     },
     {
       "t": "Comparative safety of cholinesterase inhibitors and memantine for dementia: a protocol for a network meta-analysis of randomized controlled trials",
