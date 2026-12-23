@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "works": [
     {
       "t": "Clinical Effectiveness, Safety, and Predictors of Response to Telitacicept in Myasthenia Gravis: A Meta-Analysis with Individual Patient Data Analysis",
@@ -8,8 +8,9 @@
       "v": "Bratislava Medical Journal",
       "doi": "10.1007/s44411-026-00942-2",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "H Sabet, OK Abdelsalam, N Mosad, H Khelifa, M Aldehri, et al.",
+      "kind": "art",
+      "first": false
     },
     {
       "t": "Cognitive Efficacy Of Cholinesterase Inhibitors And Memantine In Dementia: A Network Meta‐analysis",
@@ -36,11 +37,13 @@
     {
       "t": "Comparative Safety Of Cholinesterase Inhibitors And Memantine For Dementia: A Grade‐assessed Network Meta‐analysis",
       "y": 2026,
-      "v": "Alzheimer's & Dementia",
+      "v": "Alzheimer's &amp; Dementia",
       "doi": "10.1002/alz71969_000728",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "ME Abouelmagd, H Makhlouf, A Osman, N Almosilhy, M Mustafa, et al.",
+      "kind": "art",
+      "first": false,
+      "abs": "<strong>Abstract.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Cholinesterase inhibitors (ChEIs) and memantine remain the cornerstone treatments for dementia. While their efficacy has been extensively evaluated, their safety profiles remain insufficiently characterized, particularly across drug classes, dosages, and formulations. Studies suggest discontinuation rates can reach 50% in dementia, primarily due to adverse events. Clinicians need regimen‐specific, system‐level adverse‐event (AE) profiles to personalize dementia treatment.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We conducted a PRISMA‐guided systematic review and network meta‐analysis of randomized controlled trials comparing any dose or formulation of donepezil, rivastigmine, galantamine, or memantine with placebo or active comparators in adults with dementia. Six independent reviewers extracted data and assessed risk of bias (RoB 2). Random‐effects models estimated risk ratios (RRs) with 95% confidence intervals for total AEs, serious AEs (SAEs), discontinuations due to AEs, and system‐specific AEs (gastrointestinal (GI), central nervous system (CNS), cardiovascular (CVS), psychological, sleep, falls, skin). Certainty of evidence was graded with GRADE.</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>A total of 100 RCTs were included in this review. Memantine (20 mg and ER 28 mg) showed no increased risk of any AEs compared to placebo, except for CNS AEs. In contrast, donepezil 23 mg (RR = 1.77), galantamine 36 mg (RR = 1.22), and rivastigmine 17.4 mg patch (RR = 1.35) significantly increased total AE risk. High‐dose formulations of donepezil, galantamine, and rivastigmine showed non‐significant trends toward increased SAEs. Rivastigmine patches ranked the safest for SAEs but still had significantly higher discontinuation rates than placebo (RR = 1.82–2.17), and higher‐dose rivastigmine increased GI/CNS AEs. All ChEIs showed dose‐response harm on GI AEs, and only donepezil 23 mg significantly increased CVS AEs (RR = 2.5), and was the only oral drug to increase skin‐related AEs (RR = 2.63). Interestingly, donepezil 5 mg was associated with a significant risk of falls (RR = 1.43). None of the drugs was associated with psychological AEs. Certainty ranged from low to high by outcome.</p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>Safety varies meaningfully by drug, dose, and formulation. When overall tolerability is prioritized, memantine is the safest compared to comparable doses of ChEIs; low‐dose rivastigmine patches may better suit patients prone to GI events, with counseling on local reactions.</p>"
     },
     {
       "t": "Comparative efficacy of bowel preparation strategies in colorectal surgery: A network meta-analysis of randomized controlled trials",
@@ -79,8 +82,9 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000215502",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "DK Ewis, A Almarfadi, O Abdelsalam, M Ali, A Abunamoos, et al.",
+      "kind": "abs",
+      "first": false
     },
     {
       "t": "Efficacy of Transcranial Direct Current Stimulation for Chronic Lower Back Pain: An Updated Systematic Review and Meta-analysis (P10-14.007)",
@@ -97,18 +101,19 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000212997",
       "url": "",
-      "a": "M AbuZarifa, A Alnajjar, O Abdelsalam, KMH Mohamed, MB AbuZarifa",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
-      "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (rTMS) in Peripheral Neuropathic Pain: A GRADE‐Assessed Meta‐Analysis of Randomized Sham‐Controlled Trials",
+      "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (\n                    <scp>rTMS</scp>\n                    ) in Peripheral Neuropathic Pain: A\n                    <scp>GRADE</scp>\n                    ‐Assessed Meta‐Analysis of Randomized Sham‐Controlled Trials",
       "y": 2026,
       "v": "Pain Practice",
       "doi": "10.1111/papr.70169",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "OK Abdelsalam, RG Mohamed, MAT Mahmoud, AIA Dawoud, RSS Labib, et al.",
+      "kind": "art",
+      "first": true,
+      "abs": "<strong>ABSTRACT.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Peripheral neuropathic pain (PNP) results from damage to peripheral nerves, leading to intractable or exaggerated pain. Repetitive transcranial magnetic stimulation (rTMS) is a non‐invasive therapeutic method that modulates cortical neuronal activity and can promote endogenous opioid release, with a potential analgesic effect. This meta‐analysis evaluates the efficacy and safety of rTMS use in PNP patients.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We systematically searched PubMed, Web of Science, Scopus, and the Cochrane Library for randomized controlled trials (RCTs) evaluating rTMS in PNP. The primary outcome was pain intensity. Statistical analysis was performed using Review Manager version 5.4.1. Risk of bias was assessed using the Cochrane RoB 2 tool, and a random‐effects model was used to compute pooled estimates, expressed as standardized mean differences (SMD), mean differences (MD), and risk ratios (RR) with 95% confidence intervals (CI).</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>\n                      Nine studies with 435 patients were included. rTMS significantly improved pain intensity (SMD = −1.11, 95% CI: [−1.72, −0.49];\n                      p\n                       = 0.0004) and achieved a 30% reduction in pain (RR = 3.31, 95% CI: [0.98, 11.20];\n                      p\n                       = 0.05). Improvements in sleep quality (SMD = −1.02,\n                      p\n                       = 0.26) and Patient Global Impression of Change were not statistically significant (RR = 1.70,\n                      p\n                       = 0.13). Safety analysis showed no significant increase in adverse events such as headache (RR = 1.32,\n                      p\n                       = 0.1), dizziness, pain at the stimulation site, sleep disturbances, or cognitive complaints.\n                    </p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>rTMS significantly reduces pain in PNP patients without major safety concerns. While findings support its clinical utility, high heterogeneity and limited long‐term data suggest further standardized trials are warranted.</p>\n                  \n                  \n                    <strong>Prospero Registration.</strong> \n                    <p>CRD42024628350</p>"
     },
     {
       "t": "P344 Robot-assisted endoscopic submucosal dissection in gastrointestinal lesions: a systematic review and meta-analysis",
@@ -116,8 +121,9 @@
       "v": "E-Posters",
       "doi": "10.1136/gutjnl-2026-bsg.454",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "A Mahmoud Genidy, A Awad, O Khaled Abdelsalam, B Mohamed Hamed, N Mahmoud Ibrahim, et al.",
+      "kind": "abs",
+      "first": false
     },
     {
       "t": "Adjunctive Remotely Supervised tDCS in Multiple Sclerosis: A GRADE-Assessed Meta-analysis of Sham-Controlled Trials on Cognitive, Fatigue, Mobility, and Quality-of-Life Outcomes",
@@ -129,14 +135,13 @@
       "kind": "art"
     },
     {
-      "t": "Robot-assisted endoscopic submucosal dissection in gastrointestinal lesions: A systematic review and meta-analysis",
-      "y": 2026,
+      "t": "Robot-assisted Endoscopic Submucosal Dissection in Gastrointestinal Lesions: A Systematic Review and Meta-Analysis",
+      "y": 2025,
       "v": "Clinics and Research in Hepatology and Gastroenterology",
       "doi": "10.1016/j.clinre.2025.102752",
       "url": "",
-      "a": "AM Genidy, A Awad, OK Abdelsalam, BM Hamed, NM Ibrahim, et al.",
-      "kind": "art",
-      "first": false
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "Comparative safety of cholinesterase inhibitors and memantine for dementia: a protocol for a network meta-analysis of randomized controlled trials",
