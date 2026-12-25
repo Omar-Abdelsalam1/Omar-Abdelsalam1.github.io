@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "works": [
     {
       "t": "Clinical Effectiveness, Safety, and Predictors of Response to Telitacicept in Myasthenia Gravis: A Meta-Analysis with Individual Patient Data Analysis",
@@ -8,9 +8,8 @@
       "v": "Bratislava Medical Journal",
       "doi": "10.1007/s44411-026-00942-2",
       "url": "",
-      "a": "H Sabet, OK Abdelsalam, N Mosad, H Khelifa, M Aldehri, et al.",
-      "kind": "art",
-      "first": false
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "Cognitive Efficacy Of Cholinesterase Inhibitors And Memantine In Dementia: A Network Meta‐analysis",
@@ -47,8 +46,10 @@
       "v": "World Journal of Gastrointestinal Surgery",
       "doi": "10.4240/wjgs.124318",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "M AbuZarifa, M Hijazy, AZ Alnajjar, OK Abdelsalam, A Ajjur, et al.",
+      "kind": "art",
+      "first": false,
+      "abs": "<p>BACKGROUND</p>\n                  <p>Colorectal surgeries are commonly performed procedures, yet they are associated with a considerable risk of complications such as surgical site infections (SSIs) and anastomotic leaks. Preoperative approaches, including mechanical bowel preparation (MBP) and oral antibiotics (OAB), aim to reduce these risks.</p>\n                  <p>AIM</p>\n                  <p>To comprehensively evaluate and compare the efficacy of various bowel preparation approaches in reducing postoperative complications following colorectal surgery.</p>\n                  <p>METHODS</p>\n                  <p>A thorough literature search was conducted in PubMed, Cochrane Library, Web of Science, and Scopus up to April 28, 2025. A frequentist network meta-analysis with a random-effects model was used to calculate relative risks with 95% confidence intervals (CIs), and interventions were ranked using P  scores. Confidence in Network Meta-Analysis assessment was used to evaluate the confidence in the evidence. Primary outcomes included incisional SSI and organ space SSI. Secondary outcomes encompassed anastomotic leakage, postoperative ileus, and Clavien-Dindo I-II complications.</p>\n                  <p>RESULTS</p>\n                  <p>Our analysis, conducted on 38 studies, showed that the combination of MBP and OAB considerably reduced incisional SSI with a relative risk of 0.53 (95%CI: 0.29-0.99, P  = 0.04) and organ-space SSI with a relative risk of 0.62 (95%CI: 0.39-0.99, P  = 0.04), demonstrating a statistically significant effect. In the secondary outcomes, OAB-containing regimens showed superiority to the other treatments, and they also had the highest P  score.</p>\n                  <p>CONCLUSION</p>\n                  <p>Even though the combination of MBP and OAB is strongly supported as the preferred strategy for preventing infectious postoperative complications, these findings are not only in line with current recommendations but also provide a foundation for additional research that will investigate their relevance to a larger variety of surgical procedures.</p>"
     },
     {
       "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (rTMS) in Alzheimer's disease: An Updated Meta-analysis of 35 Randomized Sham-controlled Trials",
@@ -56,9 +57,8 @@
       "v": "Neuromodulation: Technology at the Neural Interface",
       "doi": "10.1016/j.neurom.2026.09.008",
       "url": "",
-      "a": "OK Abdelsalam, N Mosad, ME Abouelmagd, M Messak, NA Almosilhy, et al.",
-      "kind": "art",
-      "first": true
+      "a": "",
+      "kind": "art"
     },
     {
       "t": "Efficacy and Safety of Plerixafor in High-grade Glioma: A Systematic Review (P7-6.005)",
@@ -66,9 +66,8 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000217169",
       "url": "",
-      "a": "OK Abdelsalam, A Alnajjar, Y Arafeh, MA Zanaty, MM Sarhan, et al.",
-      "kind": "abs",
-      "first": true
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "Efficacy of Probiotics Supplementations for Management of Migraine: A Systematic Review and Meta-analysis. (P1-15.016)",
@@ -76,8 +75,9 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000215502",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "DK Ewis, A Almarfadi, O Abdelsalam, M Ali, A Abunamoos, et al.",
+      "kind": "abs",
+      "first": false
     },
     {
       "t": "Efficacy of Transcranial Direct Current Stimulation for Chronic Lower Back Pain: An Updated Systematic Review and Meta-analysis (P10-14.007)",
@@ -85,9 +85,8 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000216062",
       "url": "",
-      "a": "O Abdelsalam, H Khelifa, FK Alfahmi, M AbuZarifa, H Hamza, et al.",
-      "kind": "abs",
-      "first": true
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "Rates of Discontinuation and Nonpublication of Ischemic Stroke Trials Involving Intravenous Thrombolysis: A Cross-sectional Analysis (P8-5.006)",
@@ -99,13 +98,15 @@
       "kind": "abs"
     },
     {
-      "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (rTMS) in Peripheral Neuropathic Pain: A GRADE‐Assessed Meta‐Analysis of Randomized Sham‐Controlled Trials",
+      "t": "Efficacy and Safety of Repetitive Transcranial Magnetic Stimulation (\n                    <scp>rTMS</scp>\n                    ) in Peripheral Neuropathic Pain: A\n                    <scp>GRADE</scp>\n                    ‐Assessed Meta‐Analysis of Randomized Sham‐Controlled Trials",
       "y": 2026,
       "v": "Pain Practice",
       "doi": "10.1111/papr.70169",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "OK Abdelsalam, RG Mohamed, MAT Mahmoud, AIA Dawoud, RSS Labib, et al.",
+      "kind": "art",
+      "first": true,
+      "abs": "<strong>ABSTRACT.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Peripheral neuropathic pain (PNP) results from damage to peripheral nerves, leading to intractable or exaggerated pain. Repetitive transcranial magnetic stimulation (rTMS) is a non‐invasive therapeutic method that modulates cortical neuronal activity and can promote endogenous opioid release, with a potential analgesic effect. This meta‐analysis evaluates the efficacy and safety of rTMS use in PNP patients.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We systematically searched PubMed, Web of Science, Scopus, and the Cochrane Library for randomized controlled trials (RCTs) evaluating rTMS in PNP. The primary outcome was pain intensity. Statistical analysis was performed using Review Manager version 5.4.1. Risk of bias was assessed using the Cochrane RoB 2 tool, and a random‐effects model was used to compute pooled estimates, expressed as standardized mean differences (SMD), mean differences (MD), and risk ratios (RR) with 95% confidence intervals (CI).</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>\n                      Nine studies with 435 patients were included. rTMS significantly improved pain intensity (SMD = −1.11, 95% CI: [−1.72, −0.49];\n                      p\n                       = 0.0004) and achieved a 30% reduction in pain (RR = 3.31, 95% CI: [0.98, 11.20];\n                      p\n                       = 0.05). Improvements in sleep quality (SMD = −1.02,\n                      p\n                       = 0.26) and Patient Global Impression of Change were not statistically significant (RR = 1.70,\n                      p\n                       = 0.13). Safety analysis showed no significant increase in adverse events such as headache (RR = 1.32,\n                      p\n                       = 0.1), dizziness, pain at the stimulation site, sleep disturbances, or cognitive complaints.\n                    </p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>rTMS significantly reduces pain in PNP patients without major safety concerns. While findings support its clinical utility, high heterogeneity and limited long‐term data suggest further standardized trials are warranted.</p>\n                  \n                  \n                    <strong>Prospero Registration.</strong> \n                    <p>CRD42024628350</p>"
     },
     {
       "t": "P344 Robot-assisted endoscopic submucosal dissection in gastrointestinal lesions: a systematic review and meta-analysis",
