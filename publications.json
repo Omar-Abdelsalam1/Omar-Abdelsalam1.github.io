@@ -1,6 +1,6 @@
 {
   "orcid": "0009-0005-1609-1036",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "works": [
     {
       "t": "Clinical Effectiveness, Safety, and Predictors of Response to Telitacicept in Myasthenia Gravis: A Meta-Analysis with Individual Patient Data Analysis",
@@ -14,11 +14,13 @@
     {
       "t": "Cognitive Efficacy Of Cholinesterase Inhibitors And Memantine In Dementia: A Network Meta‐analysis",
       "y": 2026,
-      "v": "Alzheimer's & Dementia",
+      "v": "Alzheimer's &amp; Dementia",
       "doi": "10.1002/alz71969_000734",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "ME Abouelmagd, YA Ismail, A Shaheen, AA Hassan, H Makhlouf, et al.",
+      "kind": "art",
+      "first": false,
+      "abs": "<strong>Abstract.</strong> \n                  \n                    <strong>Background.</strong> \n                    <p>Cognitive outcomes of cholinesterase inhibitors (ChEIs) and memantine have been evaluated across Alzheimer’s disease (AD), vascular dementia (VaD), and Lewy body/Parkinson’s disease dementias (DLB/PDD), but comparative efficacy across drugs, doses, and dementia types remains uncertain. We conducted a network meta‐analysis (NMA) to compare and rank cognitive efficacy across these conditions.</p>\n                  \n                  \n                    <strong>Methods.</strong> \n                    <p>We performed a systematic review and random‐effects NMA of randomized controlled trials (RCTs) identified through May 2025. We included 93 RCTs reporting validated cognitive outcomes in AD, VaD, and DLB/PDD. Treatment effects were summarized as standardized mean differences (SMDs) with 95% confidence intervals (95% CIs), and treatments were ranked within each dementia category and severity subgroup where data permitted.</p>\n                  \n                  \n                    <strong>Results.</strong> \n                    <p>In AD, the highest‐ranked treatments were galantamine 32 mg (SMD 0.69, 95% CI 0.22–1.17), donepezil 27.5 mg patch (SMD 0.54, −0.07–1.15), and rivastigmine 6–12 mg (SMD 0.55, −0.11–1.22). In mild‐to‐moderate AD, rivastigmine produced the largest cognitive benefits (patch 10 mg: SMD 1.55, 0.87–2.22; tablet 12 mg: SMD 1.51, 0.94–2.09). In moderate‐to‐severe AD, the top‐ranked regimens were rivastigmine 12 mg (SMD 0.49, 0.15–0.82), donepezil 5 mg (SMD 0.46, 0.11–0.80), and memantine plus donepezil 10 mg (SMD 0.44, 0.15–0.74). In DLB/PDD, galantamine 16 mg ranked highest (SMD 1.30, 0.47–2.13), while other ChEIs also showed significant cognitive improvement. In VaD, significant benefits were observed only with donepezil 10 mg (SMD 0.34, 0.15–0.53) and donepezil 5 mg (SMD 0.22, 0.06–0.37). Memantine monotherapy showed minimal or no benefit in DLB/PDD (SMD −0.38) and VaD (SMD 0.08), and ranked low in mild‐to‐moderate AD (SMD 0.16).</p>\n                  \n                  \n                    <strong>Conclusion.</strong> \n                    <p>Rivastigmine showed the largest effects in mild‐to‐moderate AD, galantamine ranked highest in DLB/PDD, and donepezil was the only treatment demonstrating consistent cognitive benefit in VaD. These findings provide comparative rankings that can inform drug and dose selection when cognitive outcomes are prioritized.</p>"
     },
     {
       "t": "Comparative Cognitive Effects Of Cholinesterase Inhibitors Across Dementia Types: Meta‐analysis With Meta‐regression Of Rcts",
@@ -57,8 +59,9 @@
       "v": "Neuromodulation: Technology at the Neural Interface",
       "doi": "10.1016/j.neurom.2026.09.008",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "OK Abdelsalam, N Mosad, ME Abouelmagd, M Messak, NA Almosilhy, et al.",
+      "kind": "art",
+      "first": true
     },
     {
       "t": "Efficacy and Safety of Plerixafor in High-grade Glioma: A Systematic Review (P7-6.005)",
@@ -75,9 +78,8 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000215502",
       "url": "",
-      "a": "DK Ewis, A Almarfadi, O Abdelsalam, M Ali, A Abunamoos, et al.",
-      "kind": "abs",
-      "first": false
+      "a": "",
+      "kind": "abs"
     },
     {
       "t": "Efficacy of Transcranial Direct Current Stimulation for Chronic Lower Back Pain: An Updated Systematic Review and Meta-analysis (P10-14.007)",
@@ -85,8 +87,9 @@
       "v": "Neurology",
       "doi": "10.1212/wnl.0000000000216062",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "O Abdelsalam, H Khelifa, FK Alfahmi, M AbuZarifa, H Hamza, et al.",
+      "kind": "abs",
+      "first": true
     },
     {
       "t": "Rates of Discontinuation and Nonpublication of Ischemic Stroke Trials Involving Intravenous Thrombolysis: A Cross-sectional Analysis (P8-5.006)",
@@ -127,13 +130,14 @@
       "kind": "art"
     },
     {
-      "t": "Robot-assisted Endoscopic Submucosal Dissection in Gastrointestinal Lesions: A Systematic Review and Meta-Analysis",
-      "y": 2025,
+      "t": "Robot-assisted endoscopic submucosal dissection in gastrointestinal lesions: A systematic review and meta-analysis",
+      "y": 2026,
       "v": "Clinics and Research in Hepatology and Gastroenterology",
       "doi": "10.1016/j.clinre.2025.102752",
       "url": "",
-      "a": "",
-      "kind": "art"
+      "a": "AM Genidy, A Awad, OK Abdelsalam, BM Hamed, NM Ibrahim, et al.",
+      "kind": "art",
+      "first": false
     },
     {
       "t": "Comparative safety of cholinesterase inhibitors and memantine for dementia: a protocol for a network meta-analysis of randomized controlled trials",
@@ -177,8 +181,10 @@
       "v": "British Journal of Surgery",
       "doi": "10.1093/bjs/znaf128.665",
       "url": "",
-      "a": "",
-      "kind": "abs"
+      "a": "S Abualhaj, B Al Zoubi, A Aburumman, A Lotfy, O Abdelsalam, et al.",
+      "kind": "abs",
+      "first": false,
+      "abs": "<strong>Abstract.</strong> \n               \n                  <strong>Aim.</strong> \n                  <p>Early chest tubes removal after pulmonary resection has been suggested to shorten postoperative hospital stays (PHS) while maintaining patient safety. However, the evidence of its efficacy and safety is inconclusive.</p>\n               \n               \n                  <strong>Method.</strong> \n                  <p>A systematic review and meta-analysis were conducted, synthesizing evidence from observational studies and randomized controlled trials obtained from PubMed, Cochrane Library, Scopus, and Web of Science from their inception to October 2024. We reported dichotomous outcomes using risk ratios (RR) and continuous outcomes using standardized mean differences (SMD), both with 95% confidence intervals (CI).</p>\n               \n               \n                  <strong>Results.</strong> \n                  <p>A total of 8 studies with 1,932 patients satisfied eligibility criteria. There were no statistically significant differences between early chest tube removal and conventional care across the evaluated outcomes. For PHS, a standardized mean difference (SMD) of (-0.55 [-1.19, 0.09] days, P = 0.093) was observed, suggesting a trend favoring early management, though not statistically significant. There were also no significant differences in the rate of thoracentesis (RR: 1.54, [0.62, 3.81], P = 0.355), re-accumulation of pleural fluid (RR: 1.56, [0.57, 4.31], P = 0.391), and all-cause mortality (RR: 1.40, [0.58, 3.38], P = 0.449). Other complications, including pneumonia, pneumothorax, prolonged air leak, and subcutaneous emphysema, did not show statistically significant differences.</p>\n               \n               \n                  <strong>Conclusions.</strong> \n                  <p>Our study showed that early removal of the chest tube after pulmonary resection does not result in a statistically significant reduction in the length of PHS. However, it appears to be a safe approach with no increase in the rate of complications compared with conventional care.</p>"
     },
     {
       "t": "Efficacy and Safety of Arimoclomol in Amyotrophic Lateral Sclerosis: A Systematic Review and Meta-analysis (P3-11.032)",
